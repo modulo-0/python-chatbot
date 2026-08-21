@@ -1,0 +1,29 @@
+{
+    "carte": [
+        {
+            "categorie": "ccna",
+            "question": "question1",
+            "answer": "response1"
+        },
+        {
+            "categorie": "python",
+            "question": "question2",
+            "answer": "response2"
+        },
+        {
+            "categorie": "poo",
+            "question": "non",
+            "answer": "lors"
+        },
+        {
+            "categorie": "python",
+            "question": "c'est quoi python",
+            "answer": "c'est un language de programmation"
+        },
+        {
+            "categorie": "poo",
+            "question": "c'est quoi l'héritage",
+            "answer": "c'est une classe qui dérive d'une classe supérieur"
+        }
+    ]
+}

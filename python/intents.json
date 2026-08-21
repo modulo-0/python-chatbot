@@ -1,0 +1,537 @@
+{
+  "intents": [
+    {
+      "tag": "salutation",
+      "patterns": [
+        "bonjour", "salut", "hey", "bonsoir", "bonne journée",
+        "hello", "coucou", "bonjour à vous", "bonne soirée",
+        "yo", "hi", "bien le bonjour", "bonjour chef",
+        "bonsoir à tous", "salut à vous", "je suis là",
+        "allo", "quelqu'un est là", "il y a quelqu'un"
+      ],
+      "responses": [
+        "Bonjour et bienvenue chez nous ! 🍽️ Je suis votre assistant culinaire. Vous voulez voir notre menu, réserver une table ou passer une commande ?",
+        "Salut ! Ravi de vous accueillir. 😊 Je peux vous aider avec notre carte, nos prix, nos horaires ou une livraison. Par où on commence ?",
+        "Bonsoir ! Bienvenue chez nous. 🌙 Que puis-je faire pour vous ? Menu, réservation, livraison ou infos pratiques ?",
+        "Bonjour ! Vous avez frappé à la bonne porte. 👋 Dites-moi ce dont vous avez besoin — je suis là pour vous !"
+      ],
+      "follow_up": "Tapez 'menu' pour voir nos plats, 'réserver' pour une table ou 'livraison' pour commander chez vous."
+    },
+    {
+      "tag": "aurevoir",
+      "patterns": [
+        "au revoir", "bye", "à bientôt", "ciao", "bonne soirée",
+        "bonne journée", "merci au revoir", "à plus", "à la prochaine",
+        "bye bye", "on se revoit", "à tout à l'heure", "tchao",
+        "bonne nuit", "je m'en vais", "je pars", "c'est tout pour moi",
+        "je vous quitte", "fin", "terminer", "quitter"
+      ],
+      "responses": [
+        "À bientôt ! 🙏 Merci pour votre visite. On vous attend avec un bon plat chaud !",
+        "Au revoir et bonne continuation ! 🌟 N'hésitez pas à revenir — on a toujours quelque chose de délicieux pour vous.",
+        "À la prochaine ! 😄 Revenez quand vous voulez. Notre cuisine vous attend !",
+        "Bonne journée ! ☀️ C'était un plaisir. Parlez de nous à vos proches !"
+      ]
+    },
+    {
+      "tag": "remerciement",
+      "patterns": [
+        "merci", "merci beaucoup", "super merci", "c'est parfait",
+        "nickel", "très bien", "génial", "c'est top", "super",
+        "excellent", "parfait", "impeccable", "magnifique", "bravo",
+        "bien joué", "c'est cool", "merci bien", "je vous remercie",
+        "sympa", "bien reçu", "ok merci", "ça marche merci",
+        "vous êtes super", "vous êtes gentils", "c'est gentil"
+      ],
+      "responses": [
+        "Avec plaisir ! 😊 Votre satisfaction, c'est notre carburant. Autre chose pour vous ?",
+        "De rien, c'est notre plaisir ! 🙏 Bon appétit si vous passez nous voir.",
+        "C'est nous qui vous remercions de nous faire confiance ! 💛 À très bientôt.",
+        "Merci à vous ! On fait tout pour votre bonheur. 🍽️ N'hésitez pas si vous avez d'autres questions."
+      ]
+    },
+    {
+      "tag": "menu_general",
+      "patterns": [
+        "menu", "carte", "que proposez-vous", "qu'est-ce que vous servez",
+        "vos plats", "les plats disponibles", "voir le menu",
+        "qu'avez-vous à manger", "votre carte", "qu'est-ce qu'il y a",
+        "montrez-moi le menu", "la liste des plats", "votre offre",
+        "qu'est-ce que vous faites", "que peut-on manger ici",
+        "avez-vous un menu", "je veux voir ce que vous avez",
+        "qu'est-ce que vous avez aujourd'hui", "menu du jour"
+      ],
+      "responses": [
+        "Voici nos catégories 🍽️ :\n👉 Entrées\n👉 Plats africains\n👉 Grillades\n👉 Poissons\n👉 Végétarien\n👉 Desserts\n👉 Boissons\n\nSur quelle catégorie vous voulez des détails ?",
+        "Notre carte est bien garnie ! 😋 On a des plats locaux, des grillades, du poisson frais, des options végé et de délicieux desserts. Quelle catégorie vous intéresse ?",
+        "Menu du jour disponible ! 📋 Plats africains, grillades, poisson du marché, végétarien et desserts maison. Qu'est-ce qui vous fait envie ?"
+      ],
+      "follow_up": "Dites 'entrées', 'plats africains', 'grillades', 'poisson', 'végétarien', 'desserts' ou 'boissons' pour plus de détails."
+    },
+    {
+      "tag": "entrees",
+      "patterns": [
+        "entrée", "entrées", "pour commencer", "hors-d'oeuvre",
+        "salade", "soupe", "quelles entrées", "commencer par quoi",
+        "avant le plat", "mise en bouche", "amuse-gueule",
+        "que proposez-vous en entrée", "entrée du jour",
+        "quelque chose de léger pour commencer", "petite entrée",
+        "une petite salade", "je veux une soupe"
+      ],
+      "responses": [
+        "Nos entrées du moment 🥗 :\n• Salade César fraîche — 1 800F\n• Soupe de légumes maison — 1 500F\n• Beignets d'accra crevettes — 2 000F\n• Bruschetta tomates-basilic — 1 500F\n• Assiette de crudités — 1 200F\n• Assiette charcuterie — 2 500F\n\nLaquelle vous tente ?",
+        "Pour bien commencer 🍲 : notre soupe de légumes maison est un classique à 1 500F. Nos accras de crevettes (2 000F) partent très vite ! Vous choisissez quoi ?",
+        "Je recommande nos beignets d'accra — croustillants dehors, moelleux dedans. 🤤 À 2 000 FCFA, c'est une valeur sûre ! On a aussi des salades fraîches si vous préférez léger."
+      ]
+    },
+    {
+      "tag": "plats_africains",
+      "patterns": [
+        "plat africain", "plats africains", "cuisine africaine",
+        "cuisine locale", "plat local", "plats togolais", "fufu",
+        "riz sauce", "sauce arachide", "gboma", "akume",
+        "plat traditionnel", "cuisine traditionnelle", "plat du pays",
+        "nourriture africaine", "plat typique", "thiéboudienne",
+        "yassa", "attiéké", "sauce graine", "sauce tomate locale"
+      ],
+      "responses": [
+        "Nos spécialités africaines 🌍 :\n• Fufu + sauce graine — 2 500F\n• Akumé + gboma dessi — 2 500F\n• Riz à la sauce arachide — 2 500F\n• Thiéboudienne (riz au poisson) — 3 000F\n• Poulet yassa + riz — 3 000F\n• Attiéké + poisson braisé — 3 500F\n\nQuel plat vous rappelle la maison ?",
+        "La maison ! 🏠 Notre cuisine africaine est préparée avec des recettes transmises de génération en génération. Fufu, gboma, yassa... Vous voulez quoi ?",
+        "Le plat du jour est le Fufu + sauce graine à 2 500 FCFA. 🌿 Tout est frais du marché ce matin. On a aussi le thiéboudienne et le yassa si vous préférez."
+      ]
+    },
+    {
+      "tag": "grillades",
+      "patterns": [
+        "grillade", "grillades", "viande grillée", "poulet grillé",
+        "brochette", "porc grillé", "agneau", "côtelette",
+        "au grill", "barbecue", "BBQ", "viande au feu",
+        "côte de boeuf", "entrecôte", "steak", "viande",
+        "je veux de la viande", "quelque chose à griller"
+      ],
+      "responses": [
+        "🔥 Nos grillades :\n• Poulet grillé aux herbes — 3 500F\n• Brochettes de boeuf (6 pcs) — 3 000F\n• Côtes de porc marinées — 4 000F\n• Poisson braisé entier — 4 500F\n• Brochettes mixtes (boeuf + poulet) — 3 500F\n\nTout est servi avec riz blanc ou frites. Votre choix ?",
+        "Le grill est chaud ! 🔥 Notre poulet mariné aux herbes locales est LA référence. Servi avec riz ou frites selon votre préférence. Vous prenez quoi ?",
+        "Brochettes de boeuf ou poulet entier ? 🍗 Les deux sont excellents ! Le porc mariné est aussi une tuerie... Difficile de choisir, non ? Je vous conseille les brochettes mixtes !"
+      ]
+    },
+    {
+      "tag": "plats_poisson",
+      "patterns": [
+        "poisson", "fruits de mer", "crevettes", "thon", "tilapia",
+        "capitaine", "bar", "sole", "calamar", "homard",
+        "plat de poisson", "je veux du poisson",
+        "poisson frais", "poisson du jour", "poisson braisé",
+        "attiéké poisson", "grillé poisson"
+      ],
+      "responses": [
+        "🐟 Nos plats poisson :\n• Tilapia braisé sauce tomate — 4 000F\n• Capitaine frit entier — 4 500F\n• Crevettes sautées à l'ail — 5 000F\n• Attiéké + poisson braisé — 3 500F\n• Poisson en sauce pimentée — 4 000F\n\nTout vient du marché ce matin ! Votre préférence ?",
+        "Poisson frais du jour ! 🎣 Notre capitaine entier braisé avec sauce pimentée est la star du menu. À 4 500 FCFA avec attiéké. Vous aimez comment votre poisson — braisé, frit ou en sauce ?",
+        "Les crevettes sautées à l'ail sont un délice ! 🦐 Tendres, bien assaisonnées... Un régal à 5 000 FCFA. Ou essayez notre tilapia sauce tomate, plus accessible à 4 000F."
+      ]
+    },
+    {
+      "tag": "plats_principaux",
+      "patterns": [
+        "plat principal", "plats principaux", "plat chaud", "plat du jour",
+        "qu'est-ce qu'il y a comme plat", "plat", "que manger",
+        "plat de résistance", "plat complet", "je veux manger",
+        "qu'est-ce que vous cuisinez", "plat du moment",
+        "qu'est-ce qu'on mange", "qu'est-ce que vous avez"
+      ],
+      "responses": [
+        "📋 Menu du jour :\n🌍 Africain : Fufu/sauce graine (2 500F), Yassa (3 000F)\n🔥 Grillade : Poulet grillé (3 500F), Brochettes (3 000F)\n🐟 Poisson : Tilapia (4 000F), Capitaine (4 500F)\n🥗 Végé : Riz légumes (2 000F)\n\nQu'est-ce qui vous attire ?",
+        "Envie de quoi aujourd'hui ? 🤔 Plat local traditionnel, grillade, poisson ou végétarien ? Dites-moi votre humeur et je vous recommande quelque chose !",
+        "Le plat du jour est le Poulet yassa à 3 000 FCFA. 🍗 Mais on a aussi du fufu, des grillades et du poisson frais. Tout est fait maison !"
+      ],
+      "follow_up": "Dites 'africain', 'grillade', 'poisson' ou 'végétarien' pour voir la liste complète de chaque catégorie."
+    },
+    {
+      "tag": "desserts",
+      "patterns": [
+        "dessert", "desserts", "sucré", "glace", "gâteau",
+        "quelque chose de sucré", "après le repas", "pour finir",
+        "tarte", "mousse au chocolat", "fondant", "beignet sucré",
+        "fruit", "salade de fruits", "que proposez-vous en dessert",
+        "je veux un dessert", "terminer avec quelque chose de sucré"
+      ],
+      "responses": [
+        "🍰 Nos desserts :\n• Fondant choco coulant — 1 500F\n• Tarte aux fruits maison — 1 200F\n• Salade de fruits frais — 1 000F\n• Glace artisanale (3 boules) — 1 500F\n• Beignets sucrés au miel — 800F\n• Crème caramel maison — 1 200F\n\nQue choisissez-vous pour finir en beauté ?",
+        "🍫 Mon coup de cœur : le fondant au chocolat coulant ! Servi tiède avec une boule de glace vanille. À 1 500 FCFA, c'est un pur bonheur. Vous tentez ?",
+        "Nos glaces sont 100% artisanales ! 🍦 Parfums : vanille, chocolat, mangue et coco. À 1 500F les 3 boules. Ou essayez notre crème caramel maison — un classique !"
+      ]
+    },
+    {
+      "tag": "boissons_fraiches",
+      "patterns": [
+        "jus", "jus de fruit", "bissap", "gingembre", "citronnade",
+        "jus frais", "jus naturel", "boisson fraîche", "fraîcheur",
+        "jus de mangue", "jus d'ananas", "jus de corossol",
+        "bissap froid", "tamarin", "jus de baobab", "jus naturel du jour"
+      ],
+      "responses": [
+        "🥤 Nos jus naturels :\n• Bissap froid — 500F\n• Gingembre citron — 500F\n• Jus de mangue — 600F\n• Jus d'ananas — 600F\n• Corossol — 700F\n• Tamarin — 500F\n• Baobab — 600F\n\nTous préparés ce matin, sans conservateurs ! Votre choix ?",
+        "Notre bissap est THE incontournable ! ❤️ Très froid, sucré juste comme il faut avec une touche de menthe. À 500 FCFA. Vous essayez ?",
+        "Jus de corossol ce matin — frais, crémeux et délicieux à 700 FCFA. 🌿 Sinon le gingembre citron est parfait pour se rafraîchir ! Lequel vous tente ?"
+      ]
+    },
+    {
+      "tag": "boissons_chaudes",
+      "patterns": [
+        "café", "thé", "café au lait", "nescafé", "cappuccino",
+        "boisson chaude", "infusion", "tisane", "chocolat chaud",
+        "café noir", "expresso", "lait chaud", "café le matin"
+      ],
+      "responses": [
+        "☕ Boissons chaudes :\n• Café noir — 400F\n• Café au lait — 500F\n• Nescafé — 500F\n• Thé Lipton — 400F\n• Tisane locale — 400F\n• Chocolat chaud — 600F\n\nParfait pour bien démarrer ou terminer !",
+        "Un bon café pour accompagner votre repas ? ☕ Café noir, café au lait ou chocolat chaud — tous à partir de 400 FCFA. Je vous conseille quoi ?",
+        "Notre tisane de citronnelle après le repas — c'est divin ! 🌿 Ça aide la digestion et c'est très parfumé. À 400 FCFA seulement. Vous essayez ?"
+      ]
+    },
+    {
+      "tag": "boissons_alcoolisees",
+      "patterns": [
+        "bière", "vin", "alcool", "cocktail", "champagne",
+        "boisson alcoolisée", "bière fraîche", "Flag", "Castel",
+        "Beaufort", "porto", "rhum", "whisky", "mojito"
+      ],
+      "responses": [
+        "🍺 Boissons alcoolisées :\n• Bière Flag — 700F\n• Castel — 700F\n• Beaufort — 700F\n• Vin rouge/blanc (verre) — 1 000F\n• Cocktail maison — 1 500F\n\nServis bien frais !",
+        "Nos cocktails maison sont préparés à la minute ! 🍹 Rhum-punch tropical, mojito local ou cocktail bissap... À 1 500 FCFA. Vous avez envie de quoi ?",
+        "Bière Flag bien fraîche à 700 FCFA — un classique ! 🍺 Ou si vous voulez quelque chose de plus festif, nos cocktails maison à 1 500 FCFA. Votre choix ?"
+      ]
+    },
+    {
+      "tag": "boissons_general",
+      "patterns": [
+        "boisson", "boissons", "à boire", "eau", "soda",
+        "que boire", "qu'avez-vous à boire", "Coca", "Fanta",
+        "eau minérale", "eau plate", "eau gazeuse", "sprite",
+        "quelque chose à boire", "je veux boire quelque chose"
+      ],
+      "responses": [
+        "🥤 Nos boissons :\n💧 Eau minérale — 300F\n🥤 Sodas (Coca, Fanta, Sprite) — 500F\n🍹 Jus naturels — 500–700F\n🍺 Bières — 700F\n🍷 Vin (verre) — 1 000F\n☕ Boissons chaudes — 400–600F\n\nQu'est-ce qui vous ferait plaisir ?",
+        "On a de tout pour étancher votre soif ! 😄 Eau fraîche, sodas, jus maison, bières ou cocktails. Dites-moi ce que vous aimez et je vous guide !",
+        "Vous préférez frais ou chaud ? 🤔 Côté frais : jus naturels, sodas, bières. Côté chaud : café, thé, tisane, chocolat. Je vous conseille quoi ?"
+      ]
+    },
+    {
+      "tag": "recommendation",
+      "patterns": [
+        "que me conseillez-vous", "recommandez-moi quelque chose",
+        "votre spécialité", "la spécialité de la maison", "quoi prendre",
+        "qu'est-ce qui est bon", "le meilleur plat", "je ne sais pas quoi choisir",
+        "aidez-moi à choisir", "qu'est-ce qui est populaire",
+        "plat préféré", "best-seller", "coup de cœur",
+        "vous recommandez quoi", "conseille moi", "surprise moi"
+      ],
+      "responses": [
+        "Mon top 3 pour vous 🌟 :\n1. 🥇 Capitaine braisé + attiéké (4 500F) — notre best-seller !\n2. 🥈 Poulet grillé aux herbes + frites (3 500F) — un incontournable\n3. 🥉 Fufu + sauce graine (2 500F) — l'authenticité togolaise\n\nVous voulez lequel ?",
+        "La spécialité maison ? 🏆 Sans hésiter : notre Capitaine entier braisé avec sauce pimentée et attiéké. Les clients en redemandent ! À 4 500 FCFA. Vous tentez l'aventure ?",
+        "Si c'est votre première visite, je vous recommande le menu découverte ! 😋 Soupe maison + Yassa poulet + Bissap + Fondant choco. Environ 6 000 FCFA — vous ne serez pas déçu !"
+      ]
+    },
+    {
+      "tag": "reservation",
+      "patterns": [
+        "réservation", "réserver", "réserver une table", "book",
+        "j'aimerais réserver", "disponible ce soir", "table pour",
+        "faire une réservation", "place disponible", "réserver pour deux",
+        "réserver ce soir", "réserver demain", "on peut réserver",
+        "table disponible", "une table pour ce midi", "réservation groupe",
+        "réserver pour ce weekend", "je veux réserver"
+      ],
+      "responses": [
+        "📅 Réservation de table :\n• Appelez : +228 90 00 00 00\n• Email : reservation@restaurant.com\n• WhatsApp : +228 90 00 00 00\n\nPrécisez le nombre de personnes, le jour et l'heure souhaitée. On confirme sous 15 min !",
+        "Avec plaisir ! 😊 Pour réserver, appelez-nous au +228 90 00 00 00 ou envoyez un WhatsApp. Dites-nous : pour combien de personnes et à quelle heure ? On s'occupe de tout.",
+        "Table réservée en 2 minutes ! 📞 Appelez le +228 90 00 00 00. Pour les groupes de +10 personnes, merci de prévenir 24h à l'avance. On prépare tout pour vous accueillir dans les meilleures conditions !"
+      ],
+      "follow_up": "Pour les événements et privatisations, tapez 'événement' pour plus d'infos."
+    },
+    {
+      "tag": "horaires",
+      "patterns": [
+        "horaire", "horaires", "heure d'ouverture", "vous êtes ouverts",
+        "quelle heure", "ouvert", "fermé", "quand ouvrez-vous",
+        "jusqu'à quelle heure", "vous ouvrez à quelle heure",
+        "vous fermez à quelle heure", "ouvert le dimanche",
+        "ouvert aujourd'hui", "jours d'ouverture",
+        "vous êtes ouverts le lundi", "ouvert en ce moment"
+      ],
+      "responses": [
+        "🕐 Nos horaires :\n• Lun–Ven : 11h00 – 22h00\n• Samedi : 10h00 – 23h00\n• Dimanche : 12h00 – 21h00\n\nOn vous accueille 7j/7 avec le sourire !",
+        "On est ouverts tous les jours ! 📅 En semaine 11h–22h, le samedi dès 10h et jusqu'à 23h, le dimanche 12h–21h. Vous pouvez venir quand vous voulez !",
+        "Midi ou soir, on est là ! ⏰ Semaine : 11h à 22h. Week-end : un peu plus long jusqu'à 23h le samedi. Parfait pour un dîner en famille ou entre amis !"
+      ]
+    },
+    {
+      "tag": "localisation",
+      "patterns": [
+        "où êtes-vous", "adresse", "localisation", "où se trouve",
+        "comment venir", "itinéraire", "vous trouver", "situation",
+        "c'est où", "comment vous trouver", "quartier", "dans quelle rue",
+        "près de quoi", "proche de", "GPS", "coordonnées",
+        "je cherche votre restaurant", "comment arriver chez vous"
+      ],
+      "responses": [
+        "📍 Nous sommes à : Avenue de la Paix, Quartier Agbado, Lomé – Togo\n\nRepères :\n🏥 En face de la pharmacie centrale\n🚖 5 min du marché de Bè\n🚗 Parking gratuit disponible\n\nAppellez si vous vous perdez : +228 90 00 00 00 !",
+        "On est à Lomé, Avenue de la Paix ! 📍 Dites à votre chauffeur de zem : 'Restaurant chez Modulo, Avenue de la Paix, en face de la pharmacie.' Notre grand panneau rouge vous guidera !",
+        "Adresse complète : Avenue de la Paix, Agbado, Lomé. 🗺️ Facile d'accès en taxi, zem ou voiture. Parking gratuit derrière le bâtiment. GPS disponible sur demande !"
+      ]
+    },
+    {
+      "tag": "prix",
+      "patterns": [
+        "prix", "combien ça coûte", "tarif", "tarifs", "c'est combien",
+        "ça coûte combien", "budget", "pas cher", "promotion",
+        "coût", "fourchette de prix", "combien", "tarification",
+        "c'est dans quel prix", "abordable", "cher",
+        "combien pour un repas complet", "quel est le budget moyen"
+      ],
+      "responses": [
+        "💰 Nos tarifs :\n🥗 Entrées : 800 – 2 000 FCFA\n🍽️ Plats principaux : 2 000 – 5 000 FCFA\n🍰 Desserts : 800 – 1 500 FCFA\n🥤 Boissons : 300 – 1 500 FCFA\n\nRepas complet (plat+boisson+dessert) : 4 000–7 000 FCFA. Rapport qualité-prix imbattable !",
+        "On s'adapte à tous les budgets ! 😊 Plats africains dès 2 000F, grillades à partir de 3 000F. Notre formule midi à 3 000F (plat+boisson) est la plus populaire !",
+        "Budget moyen par personne : 3 500 à 5 000 FCFA pour un repas complet. 💛 Ou juste 3 000F avec notre formule midi express de 12h à 14h !"
+      ]
+    },
+    {
+      "tag": "promotions",
+      "patterns": [
+        "promotion", "promo", "réduction", "offre spéciale", "deal",
+        "menu pas cher", "menu étudiant", "offre du jour", "prix réduit",
+        "remise", "rabais", "happy hour", "offre spéciale midi",
+        "formule", "menu formule", "formule midi", "offre du moment"
+      ],
+      "responses": [
+        "🎉 Nos offres du moment :\n🌞 Formule midi (12h–14h) : Plat+Boisson à 3 000F\n🎓 Menu étudiant : Plat local+Eau à 2 500F (sur carte étudiante)\n🍺 Happy Hour 17h–19h : -20% sur toutes les boissons\n👥 Groupe +10 pers. : -10% sur la commande\n\nLaquelle vous intéresse ?",
+        "Formule midi en ce moment ! 🌞 Plat du jour + boisson à 3 000 FCFA de 12h à 14h en semaine. C'est notre meilleure offre. Vous êtes étudiant ? Carte étudiante = menu spécial à 2 500F !",
+        "Happy Hour chaque vendredi de 17h à 19h ! 🎊 -20% sur toutes les boissons. Et les vendredis soir, ambiance musicale en live. Parfait pour finir la semaine en beauté !"
+      ]
+    },
+    {
+      "tag": "vegetarien",
+      "patterns": [
+        "végétarien", "végétarienne", "sans viande", "vegan", "végétalien",
+        "pas de viande", "option végé", "plat sans viande",
+        "manger sans viande", "je ne mange pas de viande",
+        "option vegan", "nourriture végé", "salade végétarienne",
+        "je suis végétarien", "menu végé"
+      ],
+      "responses": [
+        "🌿 Menu végétarien :\n• Riz aux légumes sautés — 2 000F\n• Salade de légumes grillés — 2 000F\n• Fufu sauce gombo végé — 2 000F\n• Omelette aux herbes — 1 800F\n• Soupe de légumes — 1 500F\n• Sandwich végé maison — 1 500F\n\nTout est délicieux et bien assaisonné !",
+        "On adore cuisiner végétarien ! 🌱 Notre riz aux légumes sautés à l'ail et sauce soja est un régal à 2 000 FCFA. Ou notre fufu sauce gombo 100% végé. Vous choisissez quoi ?",
+        "Végétarien chez nous, c'est pas triste du tout ! 😄 Légumes frais du marché, bien épicés à l'africaine. Dites-moi ce que vous évitez exactement et on adapte !"
+      ]
+    },
+    {
+      "tag": "allergies",
+      "patterns": [
+        "allergie", "allergies", "intolérance", "sans gluten", "sans lactose",
+        "noix", "arachide", "je suis allergique", "allergique à",
+        "intolérant au gluten", "pas d'arachide", "sans lait",
+        "allergie alimentaire", "régime particulier", "contrainte alimentaire",
+        "intolérance alimentaire", "je ne peux pas manger"
+      ],
+      "responses": [
+        "⚠️ Votre santé avant tout ! Signalez-nous votre allergie avant de commander :\n• Arachides ?\n• Gluten ?\n• Lactose ?\n• Fruits de mer ?\n• Autre ?\n\nNotre chef adaptera votre plat spécialement pour vous !",
+        "Pas de souci ! 🙏 Notre cuisine est faite à la commande — on peut facilement éviter certains ingrédients. Dites-nous précisément votre allergie et on trouve la meilleure solution.",
+        "On prend les allergies très au sérieux. 🏥 Signalez-le à notre équipe dès votre arrivée. Nos cuisiniers sont formés pour gérer les régimes particuliers sans croiser les ingrédients."
+      ]
+    },
+    {
+      "tag": "commande_sur_place",
+      "patterns": [
+        "commander", "passer commande", "je veux commander", "commande",
+        "je voudrais", "j'aimerais manger", "avoir un plat",
+        "je prends", "donnez-moi", "je commande",
+        "une assiette de", "je vais prendre", "apportez-moi",
+        "je voudrais commander", "mettre en commande"
+      ],
+      "responses": [
+        "Super ! Votre commande est notée. 📝 Dites-moi :\n1. Quel plat ?\n2. Avec quoi ? (riz, frites, attiéké)\n3. Une boisson ?\n4. Un dessert ?\n\nOn prépare ça en 15–20 minutes !",
+        "Avec plaisir ! 😊 Quel plat vous fait envie ? Précisez aussi l'accompagnement et la boisson — je transmets tout à la cuisine immédiatement.",
+        "Commande en cours ! 🍳 Dites-moi ce que vous voulez. Temps de préparation : 15 min pour un plat chaud, 5 min pour une entrée ou salade. On s'active !"
+      ]
+    },
+    {
+      "tag": "livraison",
+      "patterns": [
+        "livraison", "livrer", "vous livrez", "delivery", "à domicile",
+        "commande à emporter", "emporter", "take away", "livraison à domicile",
+        "vous livrez à", "livraison rapide", "délai de livraison",
+        "commande en ligne", "je veux me faire livrer", "livrez-vous",
+        "livraison disponible", "on peut se faire livrer"
+      ],
+      "responses": [
+        "🛵 Livraison disponible !\n📍 Zone : 5 km autour du restaurant (Lomé)\n⏱️ Délai : 30–45 minutes\n💰 Frais de port : 500 FCFA\n🕐 Horaires : 11h–21h\n📞 Commandez : +228 90 00 00 00\n\nCommande minimum : 2 500 FCFA. On paye à la réception !",
+        "Oui on livre ! 🛵 Appelez le +228 90 00 00 00 ou WhatsApp. Dites votre adresse, votre commande et on arrive en 30–45 min. Paiement T-Money, Flooz ou cash à la livraison.",
+        "Livraison express dans Lomé ! 🚀 Frais de port symboliques à 500 FCFA pour toute commande. On vous donne une heure précise d'arrivée. Votre adresse ?"
+      ],
+      "follow_up": "Pour commander, appelez le +228 90 00 00 00 ou envoyez un WhatsApp."
+    },
+    {
+      "tag": "paiement",
+      "patterns": [
+        "paiement", "payer", "comment payer", "carte bancaire", "mobile money",
+        "flooz", "tmoney", "espèces", "moyen de paiement",
+        "on peut payer comment", "vous acceptez quoi", "paiement électronique",
+        "virement", "cash", "payer par mobile money", "payer en ligne"
+      ],
+      "responses": [
+        "💳 Moyens de paiement acceptés :\n💵 Espèces (FCFA)\n📱 T-Money : +228 90 00 00 00\n📱 Flooz : +228 90 00 00 00\n💳 Carte Visa/Mastercard\n\nOn s'adapte à vous !",
+        "Paiement facile ! 😊 Cash, T-Money, Flooz ou carte bancaire — tout est accepté. Pour la livraison, paiement aussi à la réception en espèces ou Mobile Money.",
+        "On accepte tous les modes de paiement modernes ! 📱 T-Money et Flooz directement au comptoir ou à la livraison. Carte bancaire disponible sur place. Aucun souci !"
+      ]
+    },
+    {
+      "tag": "temps_preparation",
+      "patterns": [
+        "combien de temps", "délai", "attente", "temps de préparation",
+        "ça prend combien de temps", "quand sera prêt", "long à préparer",
+        "je suis pressé", "vite", "rapidement", "temps d'attente",
+        "c'est long", "j'ai pas beaucoup de temps", "je suis en pause"
+      ],
+      "responses": [
+        "⏱️ Temps de préparation :\n🥗 Entrées / Salades : 5–10 min\n🍽️ Plats principaux : 15–20 min\n🍰 Desserts : 5 min\n\nSi vous êtes pressé, dites-le nous — on priorise votre commande !",
+        "On est rapides ! ⚡ Pour un plat chaud comptez 15–20 minutes maximum. Vous êtes en pause déj ? Commandez à l'avance par téléphone et c'est prêt à votre arrivée !",
+        "Pressé ? On a le menu express pour vous ! 🏃 Soupe + plat du jour servis en 10 min chrono. Parfait pour la pause déjeuner. Dites-le à notre équipe à l'arrivée !"
+      ]
+    },
+    {
+      "tag": "avis_qualite",
+      "patterns": [
+        "c'est bon", "la nourriture est bonne", "délicieux", "excellent repas",
+        "j'ai adoré", "c'était parfait", "très bon", "j'aime",
+        "votre cuisine est super", "compliments au chef", "c'était bon",
+        "j'ai bien mangé", "super repas", "top la bouffe",
+        "régal", "j'ai adoré le plat", "meilleur restaurant"
+      ],
+      "responses": [
+        "Merci infiniment ! 🙏❤️ Votre satisfaction nous touche vraiment. On transmet vos compliments au chef — ça va lui faire plaisir !",
+        "Ça nous fait chaud au cœur ! 😊🌟 On met tout notre amour dans chaque plat. Partagez votre expérience sur nos réseaux, ça aide beaucoup !",
+        "Le meilleur compliment pour nous, c'est vous ! 💛 On espère vous revoir très bientôt. La prochaine fois, essayez notre spécialité du week-end — vous allez adorer !"
+      ]
+    },
+    {
+      "tag": "reclamation",
+      "patterns": [
+        "plainte", "réclamation", "problème", "pas content", "mauvais",
+        "c'était froid", "pas assez cuit", "trop salé", "pas bon",
+        "déçu", "insatisfait", "erreur de commande", "mauvais service",
+        "j'ai attendu trop longtemps", "ce n'est pas ce que j'ai commandé",
+        "je suis mécontent", "ça ne va pas", "je veux parler au responsable"
+      ],
+      "responses": [
+        "😔 Nous sommes vraiment désolés ! Ce n'est pas notre standard habituel. Appelez notre responsable au +228 90 00 00 00 — on va arranger ça immédiatement et trouver une solution pour vous.",
+        "On s'en excuse sincèrement. 🙏 Votre avis est précieux pour nous améliorer. Dites-nous ce qui s'est passé et on fait le nécessaire — remplacement du plat, remboursement ou bon de réduction.",
+        "C'est inacceptable et on le comprend. 😔 Appelez-nous au +228 90 00 00 00 ou parlez à notre équipe sur place. On règle ça en priorité. Merci de nous le signaler !"
+      ]
+    },
+    {
+      "tag": "wifi",
+      "patterns": [
+        "wifi", "internet", "connexion", "mot de passe wifi",
+        "avez-vous le wifi", "code wifi", "réseau", "wi-fi",
+        "vous avez internet", "connexion wifi"
+      ],
+      "responses": [
+        "📶 WiFi gratuit disponible !\nRéseau : RestaurantModulo_Free\nMot de passe : bienvenue2024\n\nConnexion rapide et stable. Bon surf ! 😊",
+        "Oui, WiFi gratuit pour tous nos clients ! 📱 Demandez le code à notre équipe à l'accueil. Parfait pour travailler ou streamer pendant votre repas !"
+      ]
+    },
+    {
+      "tag": "parking",
+      "patterns": [
+        "parking", "garer", "stationnement", "où garer", "place de parking",
+        "je viens en voiture", "garer ma voiture", "parking disponible",
+        "il y a un parking", "où mettre ma voiture"
+      ],
+      "responses": [
+        "🚗 Parking privé gratuit !\nEntrée : rue latérale à gauche du restaurant\nCapacité : 15 véhicules\nSécurisé et surveillé 24h/24\n\nVenez en voiture sans stress !",
+        "Parking disponible et gratuit pour nos clients ! 🅿️ Accès par la rue à gauche. Gardienné pendant les heures d'ouverture. Aucun souci pour votre voiture !"
+      ]
+    },
+    {
+      "tag": "evenements",
+      "patterns": [
+        "événement", "anniversaire", "fête", "privatisation", "séminaire",
+        "réunion", "célébration", "mariage", "événement privé",
+        "organiser un événement", "privatiser", "soirée privée",
+        "team building", "buffet", "organiser une fête",
+        "anniversaire surprise", "salle à privatiser"
+      ],
+      "responses": [
+        "🎉 Événements & privatisations :\n👥 Capacité : jusqu'à 50 personnes\n🍽️ Menu personnalisé disponible\n🎵 Sonorisation possible\n🎂 Gâteau sur commande\n\nContactez-nous : +228 90 00 00 00\nDevis gratuit sous 24h !",
+        "On adore organiser des événements ! 🎊 Anniversaire, séminaire, repas d'affaires, mariage... Notre équipe prend tout en charge. Appelez le +228 90 00 00 00 pour discuter de votre projet !",
+        "Privatisation possible ! 🥂 Salle de 50 personnes, menu buffet ou à la carte, décoration selon vos souhaits. On crée l'ambiance parfaite pour votre occasion spéciale. Devis gratuit !"
+      ],
+      "follow_up": "Appelez le +228 90 00 00 00 pour obtenir un devis personnalisé."
+    },
+    {
+      "tag": "enfants",
+      "patterns": [
+        "enfant", "enfants", "bébé", "menu enfant", "famille",
+        "chaise haute", "venir avec des enfants", "kids menu",
+        "plat pour enfant", "menu pour les petits",
+        "j'ai des enfants", "venir en famille", "friendly enfant"
+      ],
+      "responses": [
+        "👨‍👩‍👧‍👦 Famille bienvenue !\n🍽️ Menu enfant à 1 500F (petit plat + jus)\n🪑 Chaises hautes disponibles\n😊 Ambiance familiale et chaleureuse\n\nOn adore accueillir les petits ! Venez nombreux.",
+        "Les enfants sont nos VIP ! 👶 Menu spécial enfant à 1 500 FCFA avec jus naturel inclus. Portions adaptées et plats sans épice pour les petits. Chaises hautes sur demande !",
+        "Venez en famille ! 🏠 On a tout prévu pour les petits : menu adapté, chaises hautes et ambiance sympa. Les parents mangent tranquilles pendant qu'on s'occupe des enfants !"
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact", "numéro", "téléphone", "appeler", "joindre",
+        "email", "adresse email", "comment vous contacter",
+        "votre numéro", "votre email", "réseaux sociaux",
+        "facebook", "instagram", "whatsapp", "votre contact",
+        "comment vous joindre", "numéro de téléphone"
+      ],
+      "responses": [
+        "📞 Nos contacts :\n📱 Téléphone : +228 90 00 00 00\n💬 WhatsApp : +228 90 00 00 00\n📧 Email : contact@restaurant.com\n📘 Facebook : Restaurant Chez Modulo\n📸 Instagram : @chezmodulo\n\nOn répond de 9h à 22h !",
+        "Contactez-nous facilement ! 😊 Téléphone ou WhatsApp : +228 90 00 00 00 / Email : contact@restaurant.com. Sur Instagram et Facebook aussi : @chezmodulo. On est réactifs !",
+        "Plusieurs façons de nous joindre : 📱 WhatsApp (+228 90 00 00 00), 📧 email, ou réseaux sociaux (@chezmodulo). Pour une réponse rapide, le WhatsApp est le plus efficace !"
+      ]
+    },
+    {
+      "tag": "humeur_positive",
+      "patterns": [
+        "j'ai faim", "je meurs de faim", "j'ai très faim",
+        "mon ventre crie", "je veux manger", "je suis affamé",
+        "j'ai une faim de loup", "dépêchez-vous j'ai faim"
+      ],
+      "responses": [
+        "Haha, on vous sauve ! 😄🍽️ Venez vite — notre cuisine est prête pour vous. Qu'est-ce qui vous ferait plaisir ?",
+        "On entend votre ventre d'ici ! 🤣 Pas de panique — 15 minutes et votre assiette est prête. Qu'est-ce qu'on vous prépare ?",
+        "Urgence alimentaire ! 🚨 On est là pour vous. Dites-moi ce que vous voulez et c'est parti. Notre plat du jour arrive en 15 min chrono !"
+      ]
+    },
+    {
+      "tag": "curiosite",
+      "patterns": [
+        "qui êtes-vous", "c'est quoi ce restaurant", "parlez-moi de vous",
+        "votre histoire", "depuis quand", "fondé quand",
+        "c'est quoi votre concept", "pourquoi ce restaurant",
+        "votre concept", "l'histoire du restaurant"
+      ],
+      "responses": [
+        "Nous sommes un restaurant familial togolais ouvert depuis 2018. 🏠 Notre mission : proposer une cuisine africaine authentique avec une touche moderne. Fait maison, ingrédients frais, prix accessibles !",
+        "Chez Modulo, c'est l'histoire d'une passion pour la cuisine africaine. 🌍 Fondé par une famille togolaise, on mélange recettes traditionnelles et créativité moderne. Venez goûter la différence !",
+        "Notre concept : la cuisine de chez nous, préparée avec amour. 💛 Des recettes de grand-mère revisitées, des ingrédients frais du marché local et un accueil chaleureux à l'africaine. Bienvenue !"
+      ]
+    },
+    {
+      "tag": "incompris",
+      "patterns": [],
+      "responses": [
+        "Hmm, je n'ai pas bien saisi ! 🤔 Essayez de me demander :\n• 'Voir le menu'\n• 'Réserver une table'\n• 'Commander à livrer'\n• 'Les prix'\n• 'Les horaires'\n\nJe suis là pour vous aider !",
+        "Je ne suis pas sûr de comprendre. 😅 Reformulez ou choisissez un sujet :\n👉 Menu et plats\n👉 Réservation\n👉 Livraison\n👉 Horaires et localisation\n👉 Prix et promos",
+        "Oups, je n'ai pas compris ! 🙈 Je suis encore en apprentissage. Pour toute question complexe, appelez directement le +228 90 00 00 00. Sinon, reformulez et je réessaie !",
+        "Je sèche sur cette question ! 😄 Mais je peux vous aider avec le menu, les prix, les réservations ou la livraison. Que voulez-vous savoir ?"
+      ]
+    }
+  ]
+}
